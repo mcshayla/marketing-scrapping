@@ -1,0 +1,11 @@
+# One query per line.
+# Optionally append  | N  to set a per-query result limit (e.g. | 10 or | 50).
+# Lines starting with # are ignored.
+
+# ── Example queries — edit or replace with your own ──────────────────────────
+
+high school athletic director email contact              | 30
+youth soccer coach email directory                       | 20
+middle school sports coordinator contact site:edu        | 30
+"athletic director" email filetype:html                  | 50
+basketball coach staff directory contact email           | 20
